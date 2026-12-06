@@ -1,4 +1,0 @@
-class_id|instructor_id|class_name|discipline|class_date|start_time|end_time|location|capacity|fee|status
-CLS001|INS001|Karate Fundamentals|Karate|2099-08-01|09:00|10:00|Hall A|20|50.00|SCHEDULED
-CLS002|INS002|Judo Basics|Judo|2099-08-02|10:00|11:00|Hall B|16|65.00|SCHEDULED
-CLS003|INS001|Karate Practice|Karate|2025-03-05|09:00|10:00|Hall A|20|50.00|COMPLETED
