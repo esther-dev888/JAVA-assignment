@@ -1,0 +1,1 @@
+rating_id|booking_id|rating_score|comment|rating_datetime
