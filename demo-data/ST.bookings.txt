@@ -1,2 +1,0 @@
-booking_id|student_id|class_id|booking_datetime|status
-BKG001|STU001|CLS003|2025-03-01 10:00:00|BOOKED
