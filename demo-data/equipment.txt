@@ -1,0 +1,4 @@
+equipment_id|equipment_name|category|quantity|description|updated_datetime
+EQP001|Training mats|Mats|18|Kept in Hall A|2026-11-30 10:00:00
+EQP002|Punching bags|Punching bags|4|Kept in Hall B, needs repair|2026-11-30 10:00:00
+EQP003|Training gloves|Gloves|0|Kept in the store room|2026-11-30 10:00:00

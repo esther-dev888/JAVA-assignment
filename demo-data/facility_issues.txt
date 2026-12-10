@@ -1,0 +1,2 @@
+issue_id|instructor_id|officer_id|issue_title|description|location|reported_datetime|status|resolution_notes|updated_datetime
+ISS001|INS001||Damaged training mat|The corner of the blue training mat has started to lift.|Hall A|2026-11-30 23:41:58|OPEN||2026-11-30 23:41:58
