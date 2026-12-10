@@ -1,0 +1,1 @@
+user_id|username|password_hash|password_salt|full_name|role|email|phone_number|status
