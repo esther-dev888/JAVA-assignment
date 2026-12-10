@@ -1,0 +1,11 @@
+class_id|instructor_id|class_name|discipline|class_date|start_time|end_time|location|capacity|fee|status
+CLS003|INS001|Karate Practice|Karate|2025-03-05|09:00|10:00|Hall A|20|50.00|COMPLETED
+CLS001|INS001|Karate Fundamentals|Karate|2099-08-01|09:00|10:00|Hall A|20|50.00|SCHEDULED
+CLS002|INS002|Judo Basics|Judo|2099-08-02|10:00|11:00|Hall B|16|65.00|SCHEDULED
+CLS004|INS002|Judo Practice|Judo|2025-03-12|10:00|11:00|Hall B|16|65.00|COMPLETED
+CLS005|INS001|Karate Kata|Karate|2025-03-19|09:00|10:00|Hall A|20|50.00|COMPLETED
+CLS006|INS001|Karate Sparring|Karate|2025-03-26|09:00|10:00|Hall A|20|50.00|COMPLETED
+CLS007|INS002|Judo Throws|Judo|2025-04-02|10:00|11:00|Hall B|16|65.00|COMPLETED
+CLS008|INS001|Karate Grading|Karate|2025-04-09|09:00|10:00|Hall A|20|50.00|COMPLETED
+CLS009|INS002|Judo Groundwork|Judo|2025-04-16|10:00|11:00|Hall B|16|65.00|COMPLETED
+CLS010|INS001|Karate Workshop|Karate|2025-04-23|09:00|10:00|Hall A|20|50.00|CANCELLED
