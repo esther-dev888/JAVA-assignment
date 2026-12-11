@@ -1,1 +1,11 @@
 user_id|username|password_hash|password_salt|full_name|role|email|phone_number|status
+MGR001|manager1|sxL7S9yMCBuW3vkfgiUpUgBzTcpI7N1/J20rvwsAcs0=|tzMh/VX7W/t6F46WnYX4pg==|Daniel Lim|MANAGER|manager1@sda.edu.my|012-3001001|ACTIVE
+ADM001|admin1|k7c7WHR18ApiSk7dwmoTv5ZbIMOYh1kYRiPQZ2mmfWU=|NVbyIyWdR1Hkg7LP+J9X+A==|Aisha Rahman|ADMINISTRATOR|admin1@sda.edu.my|012-3002001|ACTIVE
+INS001|instructor1|rakSN02MNxT0Lgr5sCYQp7oQRkBJDeM0ozXl8FS0hTU=|XutUSH+sYx8hkHZ5uqEVwA==|Kenji Tan|INSTRUCTOR|instructor1@sda.edu.my|012-3003001|ACTIVE
+INS002|instructor2|jKgAMl5rydUuyZ9rtbTSV2shaYI7Qqg5YBlqyusjrGs=|ALRKqj/4hhlLbuSiSJGq/w==|Priya Nair|INSTRUCTOR|instructor2@sda.edu.my|012-3003002|ACTIVE
+FAC001|facility1|j7K/hixGO5oQRQEJjM12eB+w3yIvI9HkAPL0bt8rrLM=|Nq0s/Uur1/KI/+v3FBOAXA==|Hafiz Ismail|FACILITIES_OFFICER|facility1@sda.edu.my|012-3004001|ACTIVE
+ATT001|attendance1|89ey4++joZWBSPdKGHJE3GYbV+SIpoObudOCnwl89s0=|uUy/Icw3VrZfbqHOUhHcuw==|Mei Ling Wong|ATTENDANCE_OFFICER|attendance1@sda.edu.my|012-3005001|ACTIVE
+STU001|student1|M1f+NDmIE5zpYLCZuzc3Yf4eWnFq2OV9EejrteEp2iQ=|OuTfXBeAdxw9VB5weCyehA==|Adam Hakim|STUDENT|student1@sda.edu.my|012-3006001|ACTIVE
+STU002|student2|g52B44+oKXHGKXd8vAgTvR07YTSnJcq9FXEsj3oTITw=|8d/4K2vGoDuRt1dit8KnVg==|Chloe Chong|STUDENT|student2@sda.edu.my|012-3006002|ACTIVE
+STU003|student3|s7mOOfI7ACz7xyZD8mgHSe+TWIYYZGAdilam38s4iF4=|fHV6F9lj4x13BcOnbl5tkQ==|Rohan Kumar|STUDENT|student3@sda.edu.my|012-3006003|ACTIVE
+
