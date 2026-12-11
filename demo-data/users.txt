@@ -8,4 +8,5 @@ ATT001|attendance1|nG02JDo+TOAsZwZF68PiVXFG0u5bjq09Mm751lRCXak=|fZFjne3GyJ+hiNMx
 STU001|student1|/0Z4hJ2Y4XpKn0sE13F7/BWcI0sur9W9kYT3+Om9ECU=|XL2vYPIT408NCy+VWNXctw==|Adam Hakim|STUDENT|student1@sda.edu.my|012-3006001|ACTIVE
 STU002|student2|BNblWrODoJdQ8a4OAzoK+ST/CZpQJjK5ehJRAVJEKPE=|Praav375cVuinYxtFOQRpg==|Chloe Chong|STUDENT|student2@sda.edu.my|012-3006002|ACTIVE
 STU003|student3|3V33/S8WO2D4eAcWV4ss2KrR6mXKNx06MQuYkf+nZRM=|24RnGGjOoeN/+ECKrKlmTQ==|Rohan Kumar|STUDENT|student3@sda.edu.my|012-3006003|ACTIVE
+STU004|student4|HF2rkmZVK4ULbaX7xhj+yqaIepTWacdBhWe/qSeGEtU=|/gyFD+P94cCIJj+JneacLA==|Nurul Aina|STUDENT|student4@sda.edu.my|012-3006004|ACTIVE
 
