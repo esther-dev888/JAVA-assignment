@@ -13,7 +13,8 @@ public class AdminDemo {
                 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
                 frame.setContentPane(
-                        new AdminPanel(Path.of("demo-data")));
+                        new AdminPanel(Path.of(
+    "/Users/nishantkadian/Documents/GitHub/JAVA-assignment/demo-data")));
 
                 frame.setSize(1200, 650);
                 frame.setLocationRelativeTo(null);
