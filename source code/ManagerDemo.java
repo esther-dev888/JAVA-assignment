@@ -13,7 +13,8 @@ public class ManagerDemo {
                 frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
                 frame.setContentPane(
-                        new ManagerPanel(Path.of("demo-data")));
+                        new ManagerPanel(Path.of(
+    "/Users/nishantkadian/Documents/GitHub/JAVA-assignment/demo-data")));
 
                 frame.setSize(1100, 650);
                 frame.setLocationRelativeTo(null);
